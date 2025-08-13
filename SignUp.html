@@ -1,0 +1,114 @@
+<html>
+  <head>
+      <title>Signup</title>
+
+      <link rel="stylesheet"href="form.css">
+ 
+      
+  </head>
+
+  <body>
+  
+     <form action="signup.php" method="post">
+    
+        <h3 class="container"> Sign-Up </h3>  
+  <br>
+  <br>
+
+  <center>
+    <!-- Full Name -->
+    <label for="Full name">Full Name:</label>
+    <br>
+    <input type="text" placeholder="Full Name" required
+    pattern="[A-Za-z\s]{4,50}">
+  </center>
+  <br>
+  
+
+    <center> 
+      <!-- Email -->
+       <label for=" Email">Email address:</lable> 
+      <br>
+      <input type="email"  placeholder="E-mail" required>
+    </center>
+    <br>
+
+    <center> 
+      <!-- Username -->
+       <label for="Username">Username:</lable>
+      <br>
+      <input type="text"  placeholder="Username" required>
+    </center>
+    <br>
+
+    <center>
+      <!-- Password -->
+      <label for=" Password">Password:</lable>
+      <br>
+      <div class="input-box">
+      <input type="password"   id="pass" placeholder="Password" onkeyup="checkPassword()"
+          pattern="(?=.*\d)(?=.*[a-z]).{6,}"
+          title="must contain at least one Number,one Uppercase and Lowercase letter,and at least 6 Characters"
+          required> 
+
+  
+    <!-- Eye-button -->
+     <img src="hide.png" height="18" onclick="show_fn()" id="show_eye">
+
+    <img src="view.png" height="18" onclick="hide_fn()" id="hide_eye" style="display:none;">
+</div>
+
+   
+    <!-- check-Password -->
+    <p id="strength"></p> 
+    <br>
+
+    <center>
+      <!-- confirm password -->
+       <label for="password">Confirm Password:</label>
+
+       <div class="inout-box">
+
+        <input type="password" id="con-pass" placeholder="Re-enter Password"
+        pettern="(?=.*\d)(?=.*[a-z].{6,})"
+        title="must contains at least one number,one uppercase,lowercase and at least 6 characters"
+        onkeyup="confirmpass()" required>
+       </div> 
+      <p id="con-msg"></p>       
+
+       <br>
+      <center>
+      <!-- mobile number -->
+    <label for="mobile">Mobile Number :</label>
+    <br>
+    <input type="tel"  placeholder="Mobile-Number" required
+                       pattern="[6-9]{1}[0-9]{9}" maxlength="10">
+    </center>
+    <br>
+    <br>
+
+  <center>
+    <!-- check-box & T&D -->
+      <input type="checkbox"required>I Agree
+      <a href="terms.html" >Terms & Condition</a>
+  </center>
+
+    <br> <br> <br>
+   <center>
+    <!-- Button -->
+     
+    <button id="button" >Sign Up </button> 
+   <button id="button"onclick="window.location.href='signin.html'">Login</button> 
+   
+   </center>
+   
+  <br><br><br><br>
+ 
+  <div id="continue">
+  <footer>@signUp</footer>
+  </div>
+    </form>
+    
+  </body>
+   <script src="form.js"></script> 
+</html>
